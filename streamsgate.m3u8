@@ -1,63 +1,45 @@
 #EXTM3U
 # StreamsGate - MABES ENTERPRISE V7
-# Last Updated: 2026-12-02 11:50 WIB
-
-#EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/ny.png" tvg-id="NBA.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 08:00 WIB] [NBA] New York Knicks vs Chicago Bulls [SG]
-#EXTVLCOPT:http-referrer=https://xstream.st/
-#EXTVLCOPT:http-origin=https://xstream.st
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401910071/index.m3u8?st=VV9tfBRKvYcsd82dl-eeSQ&e=1796197845&_=1796187046466
+# Last Updated: 2026-12-02 12:00 WIB
 
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/tor.png" tvg-id="NBA.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 08:30 WIB] [NBA] Toronto Raptors vs Houston Rockets [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401910072/index.m3u8?st=4At2x2vxhg3nXQLwgs69sw&e=1796197845&_=1796187046480
+https://edge2.candyshop.st/live3/tv401910072/index.m3u8?st=VjMx9nL8-kv9WomuojHQSg&e=1796198457&_=1796187658347
 
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/lac.png" tvg-id="NBA.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 09:00 WIB] [NBA] LA Clippers vs Phoenix Suns [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401910073/index.m3u8?st=HdbohR7JCgqwjBEfvPJ9RQ&e=1796197845&_=1796187046493
+https://edge2.candyshop.st/live3/tv401910073/index.m3u8?st=4mzhKtDDtOFmA1_SJefcBw&e=1796198457&_=1796187658327
 
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/uta.png" tvg-id="NBA.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 10:00 WIB] [NBA] Utah Jazz vs Golden State Warriors [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401910075/index.m3u8?st=cVBf6x8jwb_EI-ujWKF3KQ&e=1796197845&_=1796187046541
+https://edge2.candyshop.st/live3/tv401910075/index.m3u8?st=0n07UdbHtwoiyTpC2jSYDw&e=1796198457&_=1796187658292
 
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/min.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 11:00 WIB] [NBA] Minnesota Timberwolves vs Portland Trail Blazers [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401910074/index.m3u8?st=rKaLvxV4vJJODRKzkhj4zg&e=1796197847&_=1796187048749
-
-#EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/nhl/500/col.png" tvg-id="NHL.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 08:00 WIB] [NHL] Colorado Avalanche vs Boston Bruins [SG]
-#EXTVLCOPT:http-referrer=https://xstream.st/
-#EXTVLCOPT:http-origin=https://xstream.st
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401892835/index.m3u8?st=BHDq7wL4MJJLafX4VwVBMw&e=1796197847&_=1796187048795
-
-#EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/nhl/500/buf.png" tvg-id="NHL.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 08:00 WIB] [NHL] Buffalo Sabres vs Edmonton Oilers [SG]
-#EXTVLCOPT:http-referrer=https://xstream.st/
-#EXTVLCOPT:http-origin=https://xstream.st
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401892836/index.m3u8?st=tMp6Ka2l02l4gtaqzefG1A&e=1796197848&_=1796187048839
+https://edge3.candyshop.st/live3/tv401910074/index.m3u8?st=iu3vMXkWEluv-8QRsOjp5Q&e=1796198457&_=1796187658312
 
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/nhl/500/dal.png" tvg-id="NHL.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 09:40 WIB] [NHL] Dallas Stars vs Seattle Kraken [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401892837/index.m3u8?st=xYM8suVwMQDya1M6ErcPlQ&e=1796197848&_=1796187048808
+https://edge2.candyshop.st/live3/tv401892837/index.m3u8?st=gYI1_HEmg38VvVqgg5YUpQ&e=1796198460&_=1796187660809
 
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/nhl/500/min.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 10:00 WIB] [NHL] Minnesota Wild vs Anaheim Ducks [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401892838/index.m3u8?st=Ro_c8sWjX0iFKsJbp-bmKQ&e=1796197850&_=1796187050951
+https://edge2.candyshop.st/live3/tv401892838/index.m3u8?st=oFmgrJeYoP4tVB8JnCxoNw&e=1796198460&_=1796187660905
 
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/nhl/500/vgk.png" tvg-id="NHL.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 10:00 WIB] [NHL] Vegas Golden Knights vs Los Angeles Kings [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401892839/index.m3u8?st=VYPU5AQGiGdTz78ypf_FAQ&e=1796197850&_=1796187051051
+https://edge3.candyshop.st/live3/tv401892839/index.m3u8?st=HJ7KaVe59wDKkLKkZT-Gnw&e=1796198460&_=1796187660891
