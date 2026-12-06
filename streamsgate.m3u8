@@ -1,249 +1,225 @@
 #EXTM3U
 # StreamsGate - MABES ENTERPRISE V7
-# Last Updated: 2026-12-06 10:50 WIB
+# Last Updated: 2026-12-06 11:01 WIB
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 10:00 WIB] [MEX_1] Toluca vs Cruz Azul [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401931985/index.m3u8?st=GKztys75Q26AgF8IOUfICw&e=1796539852&_=1796529052829
+https://edge2.candyshop.st/live3/tv401931985/index.m3u8?st=d1WuVUYZTAwMOjEYfTQJ8g&e=1796540466&_=1796529667440
 
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/bos.png" tvg-id="NBA.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 07:30 WIB] [NBA] Boston Celtics vs Detroit Pistons [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401909452/index.m3u8?st=OjgWZpjJ-m-DHKsGC7-03g&e=1796539852&_=1796529052836
+https://edge2.candyshop.st/live3/tv401909452/index.m3u8?st=laHyyZ_1xBdRZ57CXSNhyw&e=1796540466&_=1796529667340
 
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/mem.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 10:00 WIB] [NBA] Memphis Grizzlies vs Portland Trail Blazers [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401909453/index.m3u8?st=YRxbLNLm8EqRGsRh628p9A&e=1796539852&_=1796529052980
-
-#EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/nhl/500/tb.png" tvg-id="NHL.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 07:00 WIB] [NHL] Tampa Bay Lightning vs Ottawa Senators [SG]
-#EXTVLCOPT:http-referrer=https://xstream.st/
-#EXTVLCOPT:http-origin=https://xstream.st
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401892864/index.m3u8?st=WTpFM4njkH0yfjZOFRB4Ew&e=1796539852&_=1796529052892
-
-#EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/nhl/500/col.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 07:00 WIB] [NHL] Colorado Avalanche vs New York Rangers [SG]
-#EXTVLCOPT:http-referrer=https://xstream.st/
-#EXTVLCOPT:http-origin=https://xstream.st
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401892865/index.m3u8?st=_FX_4lwcYI-geHR1ISkJZw&e=1796539854&_=1796529055161
-
-#EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/nhl/500/tor.png" tvg-id="NHL.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 07:00 WIB] [NHL] Toronto Maple Leafs vs Carolina Hurricanes [SG]
-#EXTVLCOPT:http-referrer=https://xstream.st/
-#EXTVLCOPT:http-origin=https://xstream.st
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401892866/index.m3u8?st=akNSez_Em7uRqZbUyPXSjA&e=1796539854&_=1796529055229
-
-#EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png" tvg-id="NHL.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 07:00 WIB] [NHL] Winnipeg Jets vs Vegas Golden Knights [SG]
-#EXTVLCOPT:http-referrer=https://xstream.st/
-#EXTVLCOPT:http-origin=https://xstream.st
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401892867/index.m3u8?st=WTIFqUm4_84fIvNHoL9Z6Q&e=1796539854&_=1796529055274
+https://edge3.candyshop.st/live3/tv401909453/index.m3u8?st=jcPgbdND9hdE4cqY-8MS6g&e=1796540466&_=1796529667467
 
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/nhl/500/phi.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 08:00 WIB] [NHL] Philadelphia Flyers vs Minnesota Wild [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401892868/index.m3u8?st=yTFJJNYUh_ALg9R2EngQow&e=1796539854&_=1796529055274
+https://edge3.candyshop.st/live3/tv401892868/index.m3u8?st=5nsJO8j61OE2_9Qv_ZrsSQ&e=1796540466&_=1796529667401
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 10:00 WIB] [NHL] Utah Mammoth vs Los Angeles Kings [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401892869/index.m3u8?st=NuwmFibpU02V-J4Jtae0uw&e=1796539856&_=1796529057584
+https://edge3.candyshop.st/live3/tv401892869/index.m3u8?st=hLAaq6Wx8Afzm1XLtV04Rw&e=1796540468&_=1796529669862
 
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/nhl/500/dal.png" tvg-id="NHL.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 10:00 WIB] [NHL] Dallas Stars vs Vancouver Canucks [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401892870/index.m3u8?st=Ua6mLzWTgtQY9Uwn0ZBtYw&e=1796539856&_=1796529057717
+https://edge3.candyshop.st/live3/tv401892870/index.m3u8?st=gzn0NVtswzbZablmQTcR5Q&e=1796540469&_=1796529669981
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/18/1/nhl-logo-png_seeklogo-183814.png" tvg-id="NHL.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 08:00 WIB] [CFB] UCLA Bruins vs Indiana Hoosiers [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401869534/index.m3u8?st=jjUcLwLZKbFRFRHfjHiqpg&e=1796539856&_=1796529057756
+https://edge3.candyshop.st/live3/tv401869534/index.m3u8?st=h2C_0A9-G6MVu1ptLte89Q&e=1796540469&_=1796529670094
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[🔴 LIVE 08:00 WIB] [CFB] North Texas Mean Green vs UTSA Roadrunners [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401869532/index.m3u8?st=SUJ-jkNTnK4WhRII5umWpw&e=1796539856&_=1796529057665
+https://edge2.candyshop.st/live3/tv401869532/index.m3u8?st=HcKDn-Y5aSTR_KLeVRDvkw&e=1796540469&_=1796529670015
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 17:30 WIB] [TUR_1] Kocaelispor vs Erzurum BB [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401888229/index.m3u8?st=XvO7IaxkoirKj0gkELDXZA&e=1796539871&_=1796529072551
+https://edge2.candyshop.st/live3/tv401888229/index.m3u8?st=Mz-zoEWvNmR8UIGNSgQTZw&e=1796540484&_=1796529685168
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 18:15 WIB] [NED_1] SC Cambuur vs Heerenveen [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401875524/index.m3u8?st=o1bRaoMAD7r-Stbad6AYzg&e=1796539871&_=1796529072688
+https://edge3.candyshop.st/live3/tv401875524/index.m3u8?st=Wbz7hfE9eTniIQAT0doEqA&e=1796540484&_=1796529685150
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 18:30 WIB] [Serie A] Torino vs Genoa [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401875017/index.m3u8?st=kg4ZPl8tk3YsB9-B9BcegA&e=1796539871&_=1796529072694
+https://edge3.candyshop.st/live3/tv401875017/index.m3u8?st=b1-dSRPkS4lT3iW8ntIM3g&e=1796540484&_=1796529685113
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 20:00 WIB] [La Liga] Elche vs Osasuna [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401882781/index.m3u8?st=X2Wt9jbefWvAYZHMcJxUvw&e=1796539871&_=1796529072603
+https://edge3.candyshop.st/live3/tv401882781/index.m3u8?st=K1BpblWVc13gG4sSkd6o6Q&e=1796540484&_=1796529685228
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 20:00 WIB] [TUR_1] Samsunspor vs Besiktas [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401888230/index.m3u8?st=CzgTqlvEGR7O2p8dx4KGmw&e=1796539874&_=1796529074939
+https://edge2.candyshop.st/live3/tv401888230/index.m3u8?st=iee8-Wu99kkwjCQ-wrOF4g&e=1796540486&_=1796529687782
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 20:00 WIB] [TUR_1] Eyupspor vs Genclerbirligi [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401888233/index.m3u8?st=-aLQqY_Ej-7pDwL0EhcEJQ&e=1796539874&_=1796529075067
+https://edge3.candyshop.st/live3/tv401888233/index.m3u8?st=LOwHDcpD4Fq49UoM4Bj_NQ&e=1796540486&_=1796529687882
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 20:30 WIB] [NED_1] FC Utrecht vs Ajax Amsterdam [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401875528/index.m3u8?st=fSOMxjTtCBbJpYw1LhexPQ&e=1796539874&_=1796529075042
+https://edge2.candyshop.st/live3/tv401875528/index.m3u8?st=GJo2dqU0esASXwgjTzOW9g&e=1796540486&_=1796529687643
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 20:30 WIB] [NED_1] FC Twente vs Go Ahead Eagles [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401875525/index.m3u8?st=Hqa6pqJz6PFj0fpv4fTvBw&e=1796539874&_=1796529075087
+https://edge2.candyshop.st/live3/tv401875525/index.m3u8?st=N33wlB7VXNkLlNBedQur_w&e=1796540486&_=1796529687776
 
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/soccer/500/370.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 21:00 WIB] [Premier League] Fulham vs Everton [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401879212/index.m3u8?st=RZXNNA1EGMF09Pm3KiHBwg&e=1796539876&_=1796529077280
+https://edge3.candyshop.st/live3/tv401879212/index.m3u8?st=qun8dWAxAjePBlIi7mOygA&e=1796540489&_=1796529690338
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 21:00 WIB] [Premier League] Sunderland vs Newcastle United [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401878748/index.m3u8?st=PZkzFfsKUZmcWBzPA4duTg&e=1796539876&_=1796529077359
+https://edge3.candyshop.st/live3/tv401878748/index.m3u8?st=HZZgI-zc2j2aOhU8njA6eQ&e=1796540489&_=1796529690395
 
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/soccer/500/103.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 21:00 WIB] [Serie A] Atalanta vs Lazio [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401875029/index.m3u8?st=shFDb8nky0IgFjA7uDhOQQ&e=1796539876&_=1796529077376
+https://edge3.candyshop.st/live3/tv401875029/index.m3u8?st=0UtRCU6rV10Ik34HSGdgFg&e=1796540489&_=1796529690432
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 21:00 WIB] [Ligue 1] Lyon vs Troyes [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401876377/index.m3u8?st=uSdQ7555WuehNEsnrH_o0g&e=1796539876&_=1796529077433
+https://edge3.candyshop.st/live3/tv401876377/index.m3u8?st=xI-_qot4z9Usm_1j44EJoA&e=1796540489&_=1796529690418
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 21:30 WIB] [Bundesliga] Borussia Dortmund vs Schalke 04 [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401884711/index.m3u8?st=J3ebT10WZyxfKYsirbw0fQ&e=1796539878&_=1796529079581
+https://edge2.candyshop.st/live3/tv401884711/index.m3u8?st=9bp3I3QgEzcchm53ktSUEw&e=1796540492&_=1796529692949
 
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/soccer/500/86.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 22:15 WIB] [La Liga] Real Madrid vs Athletic Club [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401882785/index.m3u8?st=WWBs4eymS-UGAnKHA79sCg&e=1796539878&_=1796529079802
+https://edge2.candyshop.st/live3/tv401882785/index.m3u8?st=kPD08VPzlZH9rSWwTjWDNA&e=1796540492&_=1796529693194
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 22:30 WIB] [POR_1] Gil Vicente vs Estrela [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401885383/index.m3u8?st=ZFrZzr-FR4vzbI7qe6lhIA&e=1796539878&_=1796529079740
+https://edge3.candyshop.st/live3/tv401885383/index.m3u8?st=rgBTkNp7IlmMUhlIpOkJZg&e=1796540492&_=1796529693109
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 22:30 WIB] [POR_1] Casa Pia vs Rio Ave [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401885378/index.m3u8?st=rKeyP2zal4hP1_4DoF9Ikw&e=1796539878&_=1796529079737
+https://edge2.candyshop.st/live3/tv401885378/index.m3u8?st=ZVs2SaX7mR8vMCRN9fZE0w&e=1796540492&_=1796529693110
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 22:45 WIB] [NED_1] Excelsior vs ADO Den Haag [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401875529/index.m3u8?st=J0km3jyO-ruyQW_WeMzusw&e=1796539881&_=1796529081914
+https://edge2.candyshop.st/live3/tv401875529/index.m3u8?st=NYo2u7E3sxfUwQa1L6--FQ&e=1796540494&_=1796529695528
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 23:00 WIB] [TUR_1] Çorum FK vs Trabzonspor [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401888366/index.m3u8?st=ffbLIU6aKMkKh1fiztw59Q&e=1796539881&_=1796529082171
+https://edge2.candyshop.st/live3/tv401888366/index.m3u8?st=5qCxEdHz3EvMN2hvH9eVHg&e=1796540494&_=1796529695716
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 23:15 WIB] [Ligue 1] Brest vs Stade Rennais [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401876380/index.m3u8?st=EcyH4w0sygUn8npJpUVVGg&e=1796539881&_=1796529082010
+https://edge2.candyshop.st/live3/tv401876380/index.m3u8?st=01LQxeXMeFFya8jYD2mtVA&e=1796540494&_=1796529695753
 
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/soccer/500/359.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 23:30 WIB] [Premier League] Arsenal vs Tottenham Hotspur [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401879209/index.m3u8?st=YA4njHLaKTj-YRVPjs13Rw&e=1796539881&_=1796529082117
+https://edge2.candyshop.st/live3/tv401879209/index.m3u8?st=hvICII1P1oBrBVzh71AnUw&e=1796540494&_=1796529695670
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 23:30 WIB] [Bundesliga] VfB Stuttgart vs SV Elversberg [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge2.candyshop.st/live3/tv401884710/index.m3u8?st=uaf0dMy1xZPjHYfhmyGRlA&e=1796539883&_=1796529084241
+https://edge3.candyshop.st/live3/tv401884710/index.m3u8?st=ThJhapfDGeVeoemNml_mdw&e=1796540497&_=1796529698025
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 00:00 WIB] [Serie A] Udinese vs Juventus [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401875006/index.m3u8?st=Gn_-ryymkpo2g8VS8UMaww&e=1796539883&_=1796529084302
+https://edge3.candyshop.st/live3/tv401875006/index.m3u8?st=zRe_AOCJxMrJP6RI60Cwrg&e=1796540497&_=1796529698171
 
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/soccer/500/94.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 00:30 WIB] [La Liga] Valencia vs Getafe [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401882782/index.m3u8?st=6NG0YvRXPeTviVwJMn9JSA&e=1796539883&_=1796529084386
+https://edge2.candyshop.st/live3/tv401882782/index.m3u8?st=jYpmFaFyUJapt51wzz2xMw&e=1796540497&_=1796529698116
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 01:00 WIB] [POR_1] Vitória de Guimaraes vs Estoril [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401885381/index.m3u8?st=wA33seXxOESrsoYFdRjG0g&e=1796539885&_=1796529086585
+https://edge2.candyshop.st/live3/tv401885381/index.m3u8?st=yI3sxZwEMiPZvelbGbi48A&e=1796540499&_=1796529700495
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 02:45 WIB] [Serie A] Parma vs AC Milan [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401874995/index.m3u8?st=3-YHsKecncGfe2joh6t-jg&e=1796539885&_=1796529086615
+https://edge3.candyshop.st/live3/tv401874995/index.m3u8?st=sLCT8IIc1tbtssFtsZQ4hw&e=1796540499&_=1796529700561
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 02:45 WIB] [Ligue 1] Nice vs Marseille [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401876383/index.m3u8?st=NBG-8mBXFUdFwaH7AFJ0Pw&e=1796539885&_=1796529086709
+https://edge3.candyshop.st/live3/tv401876383/index.m3u8?st=m7lJztNx5VhMU1DsrFFbRg&e=1796540499&_=1796529700680
 
 #EXTINF:-1 tvg-logo="https://a.espncdn.com/i/teamlogos/soccer/500/244.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 03:00 WIB] [La Liga] Real Betis vs Atlético Madrid [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401882784/index.m3u8?st=fIQV_iZPJ3-Ox-yBoQUSYQ&e=1796539888&_=1796529088792
+https://edge2.candyshop.st/live3/tv401882784/index.m3u8?st=M56EUEZJsm15AVsbGlg4RA&e=1796540502&_=1796529703006
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 03:30 WIB] [POR_1] Académico de Viseu vs FC Famalicao [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401885380/index.m3u8?st=wm_Su49WNk2ff4FfXxdC3g&e=1796539888&_=1796529088826
+https://edge3.candyshop.st/live3/tv401885380/index.m3u8?st=Fa2CuyzputL1tDk-GQSQnw&e=1796540502&_=1796529703168
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/1/soccer-ball-logo-png_seeklogo-480250.png" tvg-id="SOCCER.sg.tv" group-title="BONE TV - StreamsGate",[⏰ UPCOMING 20:00 WIB] [F1] Session vs Etihad Airways Abu Dhabi Grand Prix [SG]
 #EXTVLCOPT:http-referrer=https://xstream.st/
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv600057451/index.m3u8?st=KuIZjQbjb2Oo-dap1DT9uA&e=1796539896&_=1796529096901
+https://edge3.candyshop.st/live3/tv600057451/index.m3u8?st=IdtPWvebYKpfF_k83iWjeA&e=1796540510&_=1796529710843
